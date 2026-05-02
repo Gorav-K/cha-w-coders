@@ -6,9 +6,11 @@
   "scripts": {
     "dev": "adk dev",
     "build": "adk build",
-    "deploy": "adk deploy"
+    "deploy": "adk deploy",
+    "test:bot": "adk evals rizz-coach-basic --format json"
   },
   "dependencies": {
+    "@botpress/adk": "^1.18.2",
     "@botpress/runtime": "^1.18.2"
   },
   "devDependencies": {
